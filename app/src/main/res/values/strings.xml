@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wayfork</string>
+    <string name="screen_title">今天怎么选？</string>
+    <string name="screen_description">写下两个选项，让 Wayfork 随机选一个。</string>
+    <string name="first_option_label">选项 A</string>
+    <string name="second_option_label">选项 B</string>
+    <string name="first_option_default">走熟悉的路线</string>
+    <string name="second_option_default">探索一条新路</string>
+    <string name="first_option_hint">输入第一个选项</string>
+    <string name="second_option_hint">输入第二个选项</string>
+    <string name="first_option_required">请填写第一个选项</string>
+    <string name="second_option_required">请填写第二个选项</string>
+    <string name="choose">帮我选</string>
+    <string name="choose_again">再选一次</string>
+    <string name="result_label">这次选中</string>
+    <string name="google_play">Google Play</string>
+</resources>
